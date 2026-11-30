@@ -30,11 +30,11 @@ Status: Ongoing scoping review.
 
 [Open Science Framework](https://osf.io/q4mc2/)
 
-### Dietary interventions in rheumatic diseases
+### Ultra-processed food consumption and rheumatic diseases
 
-Development of systematic review projects evaluating dietary interventions in osteoarthritis and rheumatoid arthritis, with particular attention to study trustworthiness, methodological quality, and intervention reporting.
+Systematic reviews investigating the association between ultra-processed food consumption and the risk of osteoarthritis and rheumatoid arthritis, with a particular focus on the methodological quality of epidemiological studies and the certainty of evidence.
 
-Status: Project development.
+Status: Ongoing systematic reviews.
 
 ## Genetic Epidemiology
 
