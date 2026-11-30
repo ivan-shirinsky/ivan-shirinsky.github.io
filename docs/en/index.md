@@ -2,6 +2,13 @@
 
 **Clinical Researcher | Evidence Synthesis | Cochrane Review Author | Rheumatologist**
 
+<a href="https://www.cochrane.org/get-involved/cochrane-membership">
+  <img src="member-badge-2026.png"
+       alt="Cochrane Member 2026"
+       width="150"
+       align="right">
+</a>
+
 ## About me
 
 I am a practising rheumatologist and clinical researcher with over 25 years of experience in clinical research, epidemiology, evidence synthesis, and translational medicine.
@@ -9,6 +16,7 @@ I am a practising rheumatologist and clinical researcher with over 25 years of e
 I am Head of the Laboratory of Multimorbidity in Rheumatic Diseases and Leading Researcher at the Research Institute of Internal and Preventive Medicine, Novosibirsk, Russia.
 
 My research combines evidence synthesis, clinical and population-based epidemiology, and genetic epidemiology, with a particular focus on rheumatic diseases and chronic musculoskeletal pain.
+
 
 ## Research interests
 
