@@ -1,1 +1,60 @@
+# Ivan V. Shirinsky, MD, PhD, DMSc
 
+**Clinical Researcher | Evidence Synthesis | Cochrane Review Author | Rheumatologist**
+
+## About me
+
+I am a practising rheumatologist and clinical researcher with over 25 years of experience in clinical research, epidemiology, evidence synthesis, and translational medicine.
+
+I am Head of the Laboratory of Multimorbidity in Rheumatic Diseases and Leading Researcher at the Research Institute of Internal and Preventive Medicine, Novosibirsk, Russia.
+
+My research combines evidence synthesis, clinical and population-based epidemiology, and genetic epidemiology, with a particular focus on rheumatic diseases and chronic musculoskeletal pain.
+
+## Research interests
+
+- Evidence synthesis and systematic review methodology
+- Study trustworthiness and research integrity
+- GRADE and certainty of evidence assessment
+- Osteoarthritis
+- Chronic musculoskeletal pain
+- Multimorbidity
+- Clinical and population-based epidemiology
+- Mendelian randomization and causal inference
+- Open science and reproducible research
+
+## Recent research highlight
+
+### Cochrane systematic review on turmeric for osteoarthritis
+
+In November 2026, our international research team published a Cochrane systematic review evaluating Curcuma longa (turmeric) and its active ingredients for osteoarthritis.
+
+As lead author, I had primary responsibility for the design, methodology, coordination, statistical analysis, and preparation of the review.
+
+The review addressed both the clinical effectiveness of turmeric and the trustworthiness of the available clinical evidence.
+
+The findings received extensive international media coverage, including New Scientist, The Independent, and other science and health media outlets worldwide.
+
+[Read the Cochrane Review](https://doi.org/10.1002/14651858.CD014683.pub2)
+
+## Academic qualifications
+
+- Doctor of Medical Sciences (Higher Doctorate), 2009
+- Candidate of Medical Sciences (PhD equivalent), 2003
+- Doctor of Medicine (MD), 1998
+- Honoured Physician of the Russian Federation
+
+## Professional profiles
+
+- [Google Scholar](https://scholar.google.com/citations?user=Ao8MTLMAAAAJ)
+- [ORCID](https://orcid.org/0000-0002-8603-3406)
+- [Web of Science](https://www.webofscience.com/wos/author/record/D-4344-2018)
+- [GitHub](https://github.com/ivan-shirinsky)
+- [LinkedIn](https://www.linkedin.com/in/ivan-shirinsky-08a080110/)
+
+## Contact
+
+Email: [ivan.shirinsky@gmail.com](mailto:ivan.shirinsky@gmail.com)
+
+---
+
+[Русская версия сайта](../index.md)
