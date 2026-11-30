@@ -15,7 +15,6 @@ Clinical Researcher | Evidence Synthesis | Cochrane Review Author | Rheumatologi
 - Doctor of Medical Sciences (Higher Doctorate), 2009
 - Candidate of Medical Sciences (PhD equivalent), 2003
 - Doctor of Medicine (MD), 1998
-- Honoured Physician of the Russian Federation
 
 ## Core expertise
 
