@@ -2,54 +2,57 @@
 
 ## Иван Валерьевич Ширинский
 
-### Ivan V. Shirinsky, MD, PhD, D.Med.Sc.
+**Доктор медицинских наук, ведущий научный сотрудник, врач-ревматолог.**
 
-Ревматолог, клинический эпидемиолог и исследователь.
+<a href="https://www.cochrane.org/get-involved/cochrane-membership">
+  <img src="../en/member-badge-2026.png"
+       alt="Член международной организации Cochrane"
+       width="150"
+       align="right">
+</a>
 
-Руководитель лаборатории мультиморбидности ревматических заболеваний Научно-исследовательского института терапии и профилактической медицины.
+Руководитель лаборатории изучения мультиморбидности при ревматических заболеваниях Научно-исследовательского института терапии и профилактической медицины — филиала ФИЦ Институт цитологии и генетики СО РАН (Новосибирск).
 
-Основные научные интересы:
+Более 25 лет опыта научной и клинической работы.
 
-* остеоартрит
-* хроническая боль
-* мультиморбидность
-* ревматические заболевания
-* клиническая эпидемиология
-* доказательная медицина
-* систематические обзоры и метаанализы
-* менделевская рандомизация
-* генетическая эпидемиология
+Первый автор систематического обзора Cochrane по эффективности и безопасности куркумы при остеоартрите, опубликованного в ноябре 2026 года и получившего широкое освещение в международных научных и научно-популярных СМИ.
 
-## Research Interests
+[Подробнее об обзоре Cochrane](cochrane-turmeric.md)
 
-* Osteoarthritis
-* Chronic Pain
-* Multimorbidity
-* Rheumatic Diseases
-* Clinical Epidemiology
-* Evidence-Based Medicine
-* Systematic Reviews and Meta-analyses
-* Mendelian Randomization
-* Genetic Epidemiology
+## Основные научные интересы
 
-## Research Profiles
+- Остеоартрит
+- Хроническая скелетно-мышечная боль
+- Мультиморбидность
+- Ревматические заболевания
+- Клиническая и популяционная эпидемиология
+- Доказательная медицина
+- Систематические обзоры и метаанализы
+- Оценка достоверности научных исследований (study trustworthiness)
+- Методология GRADE
+- Менделевская рандомизация
+- Генетическая эпидемиология
+- Открытая наука и воспроизводимость исследований
 
-ORCID: 0000-0002-8603-3406
+## Членство в научных организациях
 
-LinkedIn:
-https://www.linkedin.com/in/ivan-shirinsky-08a080110/
+- Член международной организации Cochrane (с ноября 2026 года).
+- Член правления Российского научного общества иммунологов (РНОИ).
 
-Google Scholar:
-https://scholar.google.com/citations?user=Ao8MTLMAAAAJ
+## Научные профили
 
-Web of Science Researcher Profile:
-https://www.webofscience.com/wos/author/record/D-4344-2018
+- [ORCID](https://orcid.org/0000-0002-8603-3406)
+- [Google Scholar](https://scholar.google.com/citations?user=Ao8MTLMAAAAJ)
+- [Web of Science](https://www.webofscience.com/wos/author/record/D-4344-2018)
+- [GitHub](https://github.com/ivan-shirinsky)
+- [LinkedIn](https://www.linkedin.com/in/ivan-shirinsky-08a080110/)
 
-GitHub:
-https://github.com/ivan-shirinsky
+## Контакты
 
-## Contact
-
-Email:
+Электронная почта:
 [ivan.shirinsky@gmail.com](mailto:ivan.shirinsky@gmail.com)
+
+---
+
+[English version](en/index.md)
 
