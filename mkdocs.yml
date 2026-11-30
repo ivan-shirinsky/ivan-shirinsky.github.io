@@ -1,10 +1,17 @@
-site_name: Иван Ширинский - ревматология и медицинские исследования
+site_name: Ivan Shirinsky | Rheumatology and Clinical Research
 site_url: https://ivan-shirinsky.github.io/
 
 theme:
   name: material
+  features:
+    - navigation.tabs
 
 nav:
-  - Главная: index.md
-  - Об авторе: about.md
-  - Обзор Cochrane: cochrane-turmeric.md
+  - Русский:
+      - Главная: index.md
+      - Об авторе: about.md
+      - Обзор Cochrane: cochrane-turmeric.md
+  - English:
+      - Home: en/index.md
+      - Cochrane Review & Media Coverage: en/cochrane-turmeric.md
+      - Curriculum Vitae: en/cv.md
