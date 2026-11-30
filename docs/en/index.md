@@ -50,6 +50,11 @@ The findings received extensive international media coverage, including New Scie
 - Candidate of Medical Sciences (PhD equivalent), 2003
 - Doctor of Medicine (MD), 1998
 
+## Professional memberships and leadership roles
+
+- Board Member, [Russian Scientific Society of Immunologists (RNOI)](https://rnoi.ru/), representing Novosibirsk.
+- Cochrane Member (since November 2026).
+
 ## Professional profiles
 
 - [Google Scholar](https://scholar.google.com/citations?user=Ao8MTLMAAAAJ)
