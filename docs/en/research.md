@@ -46,18 +46,22 @@ The project includes replication analyses, multivariable Mendelian randomization
 
 Status: Preprint published; revised manuscript under peer review.
 
-- [medRxiv preprint](https://doi.org/10.64898/2026.05.21.26353831)
+- [medRxiv preprint](https://doi.org/10.1101/2025.10.13.25337861)
 - [Data and analytical code on GitHub](https://github.com/ivan-shirinsky/neck-pain-osteoarthritis-MR)
 
 ## Clinical and Population-Based Epidemiology
 
-### Metabolic factors and musculoskeletal pain
+### Sex-specific associations between metabolic dysregulation and knee pain
 
-Population-based epidemiological research investigating the relationships between metabolic abnormalities, multimorbidity, knee pain, and osteoarthritis.
+A population-based cohort study investigating sex-specific associations between metabolic dysfunction and knee pain over approximately nine years of follow-up.
 
-Research approaches include cross-sectional and longitudinal analyses of population-based cohort data.
+Metabolic dysfunction was assessed using a continuous metabolic syndrome severity score (cMetS). Higher baseline cMetS was associated with knee pain at follow-up in males but not in females.
 
-Status: Ongoing research programme.
+Status: Preprint published; manuscript under peer review.
+
+- [medRxiv preprint](https://doi.org/10.64898/2026.05.21.26353831)
+- [Registered protocol (OSF)](https://osf.io/zfeqm/)
+- 
 
 ## Open Science
 
