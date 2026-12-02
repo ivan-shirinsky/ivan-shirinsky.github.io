@@ -45,7 +45,8 @@ The review addressed both the clinical effectiveness of turmeric and the trustwo
 
 The findings received extensive international media coverage, including New Scientist, The Independent, and other science and health media outlets worldwide.
 
-[Read the Cochrane Review](https://doi.org/10.1002/14651858.CD014683.pub2)
+[Read the Cochrane Review](https://doi.org/10.1002/14651858.CD014683.pub2) |
+[Research findings and international media coverage](cochrane-turmeric.md)
 
 ## Academic and professional qualifications
 
