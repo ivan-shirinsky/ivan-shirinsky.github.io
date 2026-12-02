@@ -55,24 +55,19 @@ As lead author, I had primary responsibility for:
 
 ## International media coverage
 
-The review received extensive international media coverage across Europe, North and South America, Asia, and Australia.
+The review has received extensive international media coverage across Europe, North and South America, Asia, and Australia.
 
-Selected media outlets include:
+According to media monitoring by Cochrane's communications team, more than 150 media articles and republications had been recorded by 26 November 2026, just one week after publication.
 
-- New Scientist (United Kingdom)
-- The Independent (United Kingdom)
-- Daily Mail (United Kingdom)
-- Everyday Health (United States)
-- Medical Xpress
-- SciTechDaily (United States)
-- Doctors.net.uk (United Kingdom)
-- Univadis (Germany)
-- Agencia SINC (Spain)
-- Infobae (Argentina)
-- El Espectador (Colombia)
-- Metrópoles (Brazil)
-- Health Chosun (South Korea)
-- Men's Fitness (Australia)
+Media outlets covering the review include New Scientist, The Independent, Daily Mail, Everyday Health, ScienceDaily, elEconomista, Metrópoles, Infobae, and others.
+
+Science journalists have shown particular interest in the methodological aspects of the review, especially the assessment of clinical trial trustworthiness.
+
+### Research attention metrics (Altmetric)
+
+Up-to-date information on media coverage and wider attention received by the review is available through Altmetric, an international research analytics service.
+
+**[View the Altmetric report for this review](https://www.altmetric.com/details/doi/10.1002/14651858.CD014683.pub2)**
 
 ## Research implications
 
