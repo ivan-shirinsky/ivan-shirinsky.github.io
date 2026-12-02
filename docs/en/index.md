@@ -17,7 +17,6 @@ I am Head of the Laboratory of Multimorbidity in Rheumatic Diseases and Leading 
 
 My research combines evidence synthesis, clinical and population-based epidemiology, and genetic epidemiology, with a particular focus on rheumatic diseases, chronic musculoskeletal pain, and multimorbidity.
 
-I welcome opportunities for international research collaboration.
 
 
 ## Research interests
