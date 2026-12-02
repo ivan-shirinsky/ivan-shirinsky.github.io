@@ -76,3 +76,56 @@ Email: [ivan.shirinsky@gmail.com](mailto:ivan.shirinsky@gmail.com)
 ---
 
 [Русская версия сайта](../index.md)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://ivanshirinsky.com/#person",
+    "name": "Ivan V. Shirinsky",
+    "alternateName": [
+      "Ivan Shirinsky",
+      "Иван Валерьевич Ширинский"
+    ],
+    "url": "https://ivanshirinsky.com/en/",
+    "jobTitle": "Rheumatologist and Clinical Researcher",
+    "sameAs": [
+      "https://orcid.org/0000-0002-8603-3406",
+      "https://scholar.google.com/citations?user=Ao8MTLMAAAJ",
+      "https://www.linkedin.com/in/ivan-shirinsky-08a080110/",
+      "https://github.com/ivan-shirinsky",
+      "https://www.webofscience.com/wos/author/record/D-4344-2018"
+    ],
+    "knowsAbout": [
+      "Rheumatology",
+      "Clinical Immunology",
+      "Evidence Synthesis",
+      "Systematic Reviews",
+      "Meta-analysis",
+      "Clinical Epidemiology",
+      "Genetic Epidemiology",
+      "Osteoarthritis",
+      "Multimorbidity",
+      "Mendelian Randomization",
+      "GRADE",
+      "Study Trustworthiness"
+    ],
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Research Institute of Internal and Preventive Medicine"
+    },
+    "memberOf": [
+      {
+        "@type": "Organization",
+        "name": "Cochrane"
+      },
+      {
+        "@type": "Organization",
+        "name": "Russian Society for Immunology"
+      }
+    ]
+  }
+}
+</script>
