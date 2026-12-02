@@ -57,25 +57,24 @@
 
 - [New evidence questions benefits of turmeric for knee arthritis](https://www.cochrane.org/about-us/news/new-evidence-questions-benefits-turmeric-knee-arthritis)
 
-## Освещение результатов исследования в СМИ
+## Освещение исследования в СМИ
 
-Результаты исследования получили широкое освещение в зарубежных и российских СМИ.
+Обзор получил широкий международный резонанс. По данным мониторинга отдела коммуникаций Cochrane, к 26 ноября 2026 года, спустя всего неделю после публикации обзора, было зарегистрировано более 150 публикаций и перепечаток в зарубежных СМИ.
 
-### Зарубежные СМИ (избранное)
+Результаты исследования получили освещение в странах Европы, Северной и Южной Америки, Азии и Австралии. Среди изданий, осветивших результаты исследования, — New Scientist, The Independent, Daily Mail, Everyday Health, ScienceDaily, elEconomista, Metrópoles, Infobae и другие.
 
-- [New Scientist (Великобритания)](https://www.newscientist.com/article/2599636-turmeric-supplements-offer-little-benefit-for-knee-osteoarthritis/)
-- [The Independent (Великобритания)](https://www.independent.co.uk/news/uk/home-news/turmeric-benefits-curcumin-supplement-knee-osteoarthritis-pain-b3087746.html)
-- [Everyday Health (США)](https://www.everydayhealth.com/orthopedic-conditions/turmeric-supplements-may-not-help-knee-arthritis/)
-- [Doctors.net.uk (Великобритания)](https://www.doctors.net.uk/news/cochrane-review-turmeric-makes-little-or-no-difference-to-knee-osteoarthritis)
-- [Medical Xpress](https://medicalxpress.com/news/2026-11-evidence-benefits-turmeric-knee-arthritis.html)
-- [Daily Mail (Великобритания)](https://www.dailymail.com/health/article-16302451/Turmeric-joint-pain-useless-remedy.html)
-- [Men's Fitness Online (Австралия)](https://mensfitnessonline.com.au/turmeric-for-knee-pain/)
-- [Health Chosun (Южная Корея)](https://health.chosun.com/english/site/data/html_dir/2026/11/23/2026112301784.html)
+Особый интерес зарубежных научных журналистов вызвали методологические аспекты обзора, в частности оценка достоверности данных клинических испытаний.
 
-### Российские СМИ (избранное)
+### Российские СМИ
 
 - [Известия](https://iz.ru/2204866/uchenye-soobshchili-o-nekhvatke-dokazatelstv-polzy-kurkumy-pri-artroze-izi)
 - [RT](https://russiatoday.ru/science/article/1712769-kurkuma-polza-osteoartrit-obzor)
+
+### Показатели международного внимания (Altmetric)
+
+Altmetric — международный аналитический сервис, отслеживающий упоминания научных публикаций в средствах массовой информации, социальных сетях и других источниках. В отличие от традиционных показателей научного цитирования, показатели Altmetric позволяют оценить внимание к исследованию как в научном сообществе, так и за его пределами.
+
+**[Актуальные показатели Altmetric и данные об освещении обзора в СМИ](https://www.altmetric.com/details/doi/10.1002/14651858.CD014683.pub2)**
 
 
 ## Библиографическая информация
