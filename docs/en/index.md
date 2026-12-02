@@ -11,13 +11,13 @@
 
 ## About me
 
-I am a practising rheumatologist (since 2001) and clinical researcher with over 25 years of experience in clinical and translational research.
-
-My professional and academic background encompasses both rheumatology and clinical immunology. I completed residency training in clinical immunology and earned both my PhD-equivalent and higher doctoral degrees in immunology.
+I am a practising rheumatologist and clinical researcher with over 25 years of experience in clinical and translational research. My professional and academic background encompasses both rheumatology and clinical immunology.
 
 I am Head of the Laboratory of Multimorbidity in Rheumatic Diseases and Leading Researcher at the Research Institute of Internal and Preventive Medicine, Novosibirsk, Russia.
 
-My research combines evidence synthesis, clinical and population-based epidemiology, and genetic epidemiology, with a particular focus on rheumatic diseases and chronic musculoskeletal pain.
+My research combines evidence synthesis, clinical and population-based epidemiology, and genetic epidemiology, with a particular focus on rheumatic diseases, chronic musculoskeletal pain, and multimorbidity.
+
+I welcome opportunities for international research collaboration.
 
 
 ## Research interests
@@ -30,7 +30,7 @@ My research combines evidence synthesis, clinical and population-based epidemiol
 - Multimorbidity
 - Clinical immunology and immunopathology
 - Clinical and population-based epidemiology
-- Mendelian randomization and causal inference
+- Genetic epidemiology, Mendelian randomization, and causal inference
 - Open science and reproducible research
 
 ## Recent research highlight
