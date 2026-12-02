@@ -3,6 +3,7 @@ site_url: https://ivanshirinsky.com/
 
 theme:
   name: material
+  custom_dir: overrides
   features:
     - navigation.tabs
 
