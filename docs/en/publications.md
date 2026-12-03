@@ -4,6 +4,26 @@ A selection of publications reflecting my research
 in clinical epidemiology, drug repurposing,
 clinical immunology, and rheumatology.
 
+## Evidence synthesis
+
+### Cochrane systematic review on turmeric for osteoarthritis
+
+**Shirinsky I**, Shirinsky V, Filatova K, Yu ZY,
+Netterström Wedin F, Chi Y, Bleakley C.
+
+[Curcuma longa (turmeric) or its active ingredients
+for osteoarthritis](https://doi.org/10.1002/14651858.CD014683.pub2).
+
+*Cochrane Database of Systematic Reviews*, 2026.
+
+A systematic review evaluating the efficacy and safety
+of turmeric-based interventions for osteoarthritis,
+with particular attention to the trustworthiness of
+clinical trial evidence.
+
+[Read more about the review and its international
+media coverage](cochrane-turmeric.md).
+
 ## Clinical and population-based epidemiology
 
 ### H1-antihistamines and knee osteoarthritis
