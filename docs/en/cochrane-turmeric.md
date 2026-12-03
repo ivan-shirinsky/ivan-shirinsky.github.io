@@ -63,9 +63,7 @@ Media outlets covering the review include New Scientist, The Independent, Daily 
 
 Science journalists have shown particular interest in the methodological aspects of the review, especially the assessment of clinical trial trustworthiness.
 
-### Research attention metrics (Altmetric)
-
-Up-to-date information on media coverage and wider attention received by the review is available through Altmetric, an international research analytics service.
+### Altmetric Attention Score
 
 <script type="text/javascript" src="https://embed.altmetric.com/assets/embed.js"></script>
 
