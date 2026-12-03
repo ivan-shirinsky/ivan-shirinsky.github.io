@@ -73,8 +73,6 @@ Science journalists have shown particular interest in the methodological aspects
      data-doi="10.1002/14651858.CD014683.pub2">
 </div>
 
-[**View the full Altmetric report**](https://www.altmetric.com/details/doi/10.1002/14651858.CD014683.pub2)
-
 ---
 
 [English homepage](index.md) | [Русская версия](../cochrane-turmeric.md)
