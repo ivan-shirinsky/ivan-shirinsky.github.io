@@ -127,8 +127,7 @@ A randomized pilot trial investigating the potential
 of simvastatin as an adjunctive treatment for
 non-infectious uveitis.
 
-### Immunomodulatory effects of simvastatin
-in rheumatoid arthritis
+### Immunomodulatory effects of simvastatin in rheumatoid arthritis
 
 **Shirinsky IV**, Zheltova OI, Solovyova NY,
 Kozlov VA, Shirinsky VS.
