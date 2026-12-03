@@ -67,7 +67,15 @@ Science journalists have shown particular interest in the methodological aspects
 
 Up-to-date information on media coverage and wider attention received by the review is available through Altmetric, an international research analytics service.
 
-**[View the Altmetric report for this review](https://www.altmetric.com/details/doi/10.1002/14651858.CD014683.pub2)**
+<script type="text/javascript" src="https://embed.altmetric.com/assets/embed.js"></script>
+
+<div class="altmetric-embed"
+     data-badge-type="large-donut"
+     data-badge-details="right"
+     data-doi="10.1002/14651858.CD014683.pub2">
+</div>
+
+[**View the full Altmetric report**](https://www.altmetric.com/details/doi/10.1002/14651858.CD014683.pub2)
 
 ---
 
