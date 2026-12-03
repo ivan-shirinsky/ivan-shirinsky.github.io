@@ -71,7 +71,7 @@
 ### Зарубежные СМИ (избранное)
 
 - **Великобритания:** New Scientist, The Independent, Daily Mail
-- **США:** Everyday Health, ScienceDaily, Medical Xpress
+- **США:** Everyday Health, ScienceDaily, HealthDay, Drugs.com, Rheumatology Advisor
 - **Германия:** Deutsches Ärzteblatt, Univadis
 - **Китай:** ScienceNet
 - **Индия:** Tech Explorist
