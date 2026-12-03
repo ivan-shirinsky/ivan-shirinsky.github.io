@@ -69,28 +69,6 @@ Up-to-date information on media coverage and wider attention received by the rev
 
 **[View the Altmetric report for this review](https://www.altmetric.com/details/doi/10.1002/14651858.CD014683.pub2)**
 
-## Research implications
-
-The review highlights several important priorities for future research:
-
-- Improving the methodological quality and reporting of clinical trials
-- Assessing study trustworthiness in evidence synthesis
-- Distinguishing statistical significance from clinically important benefits
-- Improving transparency and reproducibility in clinical research
-- Strengthening the evidence base for clinical decision-making
-
-## Related research interests
-
-- Study trustworthiness and research integrity
-- Systematic review and meta-analysis methodology
-- GRADE and certainty of evidence assessment
-- Evidence-based rheumatology
-- Research transparency and reproducibility
-
-## Media and research enquiries
-
-Email: [ivan.shirinsky@gmail.com](mailto:ivan.shirinsky@gmail.com)
-
 ---
 
 [English homepage](index.md) | [Русская версия](../cochrane-turmeric.md)
