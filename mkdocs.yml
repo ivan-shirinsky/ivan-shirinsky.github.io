@@ -11,11 +11,13 @@ nav:
   - Русский:
       - Главная: index.md
       - Об авторе: about.md
+      - Наша команда: team.md
       - Публикации на английском языке: publications-en.md
       - Публикации на русском языке: publications-ru.md
       - Обзор Cochrane: cochrane-turmeric.md
   - English:
       - Home: en/index.md
+      - Our Research Team: en/team.md
       - Research Projects: en/research.md
       - Selected Publications: en/publications.md
       - Cochrane Review & Media Coverage: en/cochrane-turmeric.md
