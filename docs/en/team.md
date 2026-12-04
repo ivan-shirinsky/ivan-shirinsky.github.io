@@ -9,10 +9,10 @@ Novosibirsk, Russia.
 
 ## Team Members
 
-- **Ivan V. Shirinsky, MD, PhD, DMedSci** — Head of the Laboratory.
-- **Valery S. Shirinsky, MD, DMedSci, Professor** — Leading Researcher, Honored Physician of the Russian Federation.
-- **Alexandra A. Makogon** — Junior Researcher.
-- **Elizaveta A. Aleksandrovich** — Junior Researcher.
+- **Ivan V. Shirinsky, MD, PhD, DMedSci** — Head of the Laboratory, Rheumatologist.
+- **Valery S. Shirinsky, MD, DMedSci, Professor** — Leading Researcher, Rheumatologist, Honored Physician of the Russian Federation.
+- **Alexandra A. Makogon, MD** — Junior Researcher, Rheumatologist.
+- **Elizaveta A. Aleksandrovich, MD** — Junior Researcher.
 
 ## Institutional Website
 
