@@ -11,6 +11,8 @@ nav:
   - Русский:
       - Главная: index.md
       - Об авторе: about.md
+      - Публикации на английском языке: publications-en.md
+      - Публикации на русском языке: publications-ru.md
       - Обзор Cochrane: cochrane-turmeric.md
   - English:
       - Home: en/index.md
