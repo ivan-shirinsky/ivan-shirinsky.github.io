@@ -16,4 +16,4 @@
 
 ## Официальная страница лаборатории
 
-[Лаборатория на сайте НИИТПМ](URL)
+[Лаборатория на сайте НИИТПМ](https://iimed.ru/laboratories/laboratoriya-izucheniya-multimorbidnosti-revmaticheskih-zabolevaniy/)
