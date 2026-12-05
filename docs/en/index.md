@@ -2,11 +2,11 @@
 
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 24px;">
 
-  <a href="https://www.cochrane.org/get-involved/cochrane-membership">
-    <img src="member-badge-2026.png"
-         alt="Cochrane Member 2026"
-         style="width: 150px;">
-  </a>
+ <a href="https://www.cochrane.org/get-involved/cochrane-membership">
+  <img src="member-badge-2026.png"
+       alt="Cochrane Member 2026"
+       style="width: 130px;">
+</a>
 
   <div style="flex: 1; min-width: 180px; display: flex; justify-content: center;">
     <div style="font-size: 1.2em; font-weight: 600; line-height: 1.9; text-align: left;">
