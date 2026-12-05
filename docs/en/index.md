@@ -8,7 +8,7 @@
          style="width: 120px;">
   </a>
 
-  <div style="flex: 1; min-width: 180px; font-size: 1.05em; font-weight: 600; line-height: 1.9;">
+   <div style="flex: 1; min-width: 180px; font-size: 1.05em; font-weight: 600; line-height: 1.9; text-align: center;">
     Clinical Researcher<br>
     Evidence Synthesis<br>
     Cochrane Review Author<br>
