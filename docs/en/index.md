@@ -8,12 +8,14 @@
          style="width: 120px;">
   </a>
 
-   <div style="flex: 1; min-width: 180px; font-size: 1.05em; font-weight: 600; line-height: 1.9; text-align: center;">
+<div style="flex: 1; min-width: 180px; display: flex; justify-content: center;">
+  <div style="font-size: 1.05em; font-weight: 600; line-height: 1.9; text-align: left;">
     Clinical Researcher<br>
+    Rheumatologist<br>
     Evidence Synthesis<br>
-    Cochrane Review Author<br>
-    Rheumatologist
+    Cochrane Review Author
   </div>
+</div>
 
   <img src="/assets/images/ivan-shirinsky.jpg"
        alt="Ivan Shirinsky, clinical researcher and rheumatologist"
