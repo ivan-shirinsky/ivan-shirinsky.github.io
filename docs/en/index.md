@@ -1,13 +1,10 @@
 # Ivan V. Shirinsky, MD, PhD, DMSc
 
-**Clinical Researcher | Evidence Synthesis | Cochrane Review Author | Rheumatologist**
+<img src="/assets/images/ivan-shirinsky.jpg"
+     alt="Ivan Shirinsky, clinical researcher and rheumatologist"
+     style="float: right; width: 220px; max-width: 40%; margin: 0 0 16px 24px; border-radius: 6px;">
 
-<a href="https://www.cochrane.org/get-involved/cochrane-membership">
-  <img src="member-badge-2026.png"
-       alt="Cochrane Member 2026"
-       width="150"
-       align="right">
-</a>
+**Clinical Researcher | Evidence Synthesis | Cochrane Review Author | Rheumatologist**
 
 ## About me
 
@@ -67,8 +64,16 @@ clinical research.
 
 ## Professional memberships and leadership roles
 
+<a href="https://www.cochrane.org/get-involved/cochrane-membership">
+  <img src="member-badge-2026.png"
+       alt="Cochrane Member 2026"
+       style="float: right; width: 120px; margin: 0 0 16px 24px;">
+</a>
+
 - Board Member, [Russian Society for Immunology (RSI)](https://rnoi.ru/), representing Novosibirsk.
 - Cochrane Member (since November 2026).
+
+<div style="clear: both;"></div>
 
 ## Professional profiles
 
@@ -94,6 +99,7 @@ Email: [ivan.shirinsky@gmail.com](mailto:ivan.shirinsky@gmail.com)
     "@type": "Person",
     "@id": "https://ivanshirinsky.com/#person",
     "name": "Ivan V. Shirinsky",
+    "image": "https://ivanshirinsky.com/assets/images/ivan-shirinsky.jpg",
     "alternateName": [
       "Ivan Shirinsky",
       "Иван Валерьевич Ширинский"
