@@ -11,7 +11,7 @@
   </a>
 
 <div style="flex: 1; min-width: 180px; display: flex; justify-content: center;">
-  <div style="font-size: 1.2em; font-weight: 500; line-height: 1.9; text-align: left;">
+  <div style="font-size: 1.05em; font-weight: 500; line-height: 1.9; text-align: left;">
     Врач-ревматолог<br>
     Доктор медицинских наук<br>
     Клинический исследователь<br>
