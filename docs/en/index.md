@@ -6,6 +6,12 @@
 
 **Clinical Researcher | Evidence Synthesis | Cochrane Review Author | Rheumatologist**
 
+<a href="https://www.cochrane.org/get-involved/cochrane-membership">
+  <img src="member-badge-2026.png"
+       alt="Cochrane Member 2026"
+       width="75">
+</a>
+
 ## About me
 
 I am a practising rheumatologist and clinical researcher with over 25 years of experience in clinical and translational research. My professional and academic background encompasses both rheumatology and clinical immunology.
@@ -66,12 +72,6 @@ clinical research.
 
 - Board Member, [Russian Society for Immunology (RSI)](https://rnoi.ru/), representing Novosibirsk.
 - Cochrane Member (since November 2026).
-
-<a href="https://www.cochrane.org/get-involved/cochrane-membership">
-  <img src="member-badge-2026.png"
-       alt="Cochrane Member 2026"
-       width="90">
-</a>
 
 ## Professional profiles
 
