@@ -10,15 +10,14 @@
          style="width: 120px;">
   </a>
 
-<div style="flex: 1; min-width: 180px; font-size: 1.05em; font-weight: 600; line-height: 1.9; text-align: center;">
+<div style="flex: 1; min-width: 180px; display: flex; justify-content: center;">
+  <div style="font-size: 1.05em; font-weight: 600; line-height: 1.9; text-align: left;">
     Врач-ревматолог<br>
     Доктор медицинских наук<br>
-    Клинический исследователь<br>  
+    Клинический исследователь<br>
     Синтез научных доказательств<br>
-    Автор обзора Cochrane  
-    
-    
-    
+    Автор обзора Cochrane
+  </div>
 </div>
 
   <img src="/assets/images/ivan-shirinsky.jpg"
