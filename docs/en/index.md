@@ -64,16 +64,14 @@ clinical research.
 
 ## Professional memberships and leadership roles
 
-<a href="https://www.cochrane.org/get-involved/cochrane-membership">
-  <img src="member-badge-2026.png"
-       alt="Cochrane Member 2026"
-       style="float: right; width: 120px; margin: 0 0 16px 24px;">
-</a>
-
 - Board Member, [Russian Society for Immunology (RSI)](https://rnoi.ru/), representing Novosibirsk.
 - Cochrane Member (since November 2026).
 
-<div style="clear: both;"></div>
+<a href="https://www.cochrane.org/get-involved/cochrane-membership">
+  <img src="member-badge-2026.png"
+       alt="Cochrane Member 2026"
+       width="90">
+</a>
 
 ## Professional profiles
 
