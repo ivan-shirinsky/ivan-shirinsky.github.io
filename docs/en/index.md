@@ -1,16 +1,27 @@
 # Ivan V. Shirinsky, MD, PhD, DMSc
 
-<img src="/assets/images/ivan-shirinsky.jpg"
-     alt="Ivan Shirinsky, clinical researcher and rheumatologist"
-     style="float: right; width: 220px; max-width: 40%; margin: 0 0 16px 24px; border-radius: 6px;">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 24px;">
 
-**Clinical Researcher | Evidence Synthesis | Cochrane Review Author | Rheumatologist**
+  <a href="https://www.cochrane.org/get-involved/cochrane-membership">
+    <img src="member-badge-2026.png"
+         alt="Cochrane Member 2026"
+         style="width: 120px;">
+  </a>
 
-<a href="https://www.cochrane.org/get-involved/cochrane-membership">
-  <img src="member-badge-2026.png"
-       alt="Cochrane Member 2026"
-       style="float: left; width: 75px; margin: 0 16px 8px 0;">
-</a>
+  <div style="flex: 1; min-width: 180px; font-size: 1.05em; font-weight: 600; line-height: 1.9;">
+    Clinical Researcher<br>
+    Evidence Synthesis<br>
+    Cochrane Review Author<br>
+    Rheumatologist
+  </div>
+
+  <img src="/assets/images/ivan-shirinsky.jpg"
+       alt="Ivan Shirinsky, clinical researcher and rheumatologist"
+       style="width: 220px; max-width: 100%; border-radius: 6px;">
+
+</div>
+
+## About me
 
 I am a practising rheumatologist and clinical researcher with over 25 years of experience in clinical and translational research. My professional and academic background encompasses both rheumatology and clinical immunology.
 
