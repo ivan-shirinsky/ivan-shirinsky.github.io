@@ -2,14 +2,28 @@
 
 ## Иван Валерьевич Ширинский
 
-**Доктор медицинских наук, ведущий научный сотрудник, врач-ревматолог.**
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 24px;">
 
-<a href="https://www.cochrane.org/get-involved/cochrane-membership">
-  <img src="../en/member-badge-2026.png"
-       alt="Член международной организации Cochrane"
-       width="150"
-       align="right">
-</a>
+  <a href="https://www.cochrane.org/get-involved/cochrane-membership">
+    <img src="../en/member-badge-2026.png"
+         alt="Член международной организации Cochrane"
+         style="width: 120px;">
+  </a>
+
+  <div style="flex: 1; min-width: 180px; font-size: 1.05em; font-weight: 600; line-height: 1.9; text-align: center;">
+    Клинический исследователь<br>
+    Синтез научных доказательств<br>
+    Автор обзоров Cochrane<br>
+    Врач-ревматолог
+  </div>
+
+  <img src="/assets/images/ivan-shirinsky.jpg"
+       alt="Иван Валерьевич Ширинский"
+       style="width: 220px; max-width: 100%; border-radius: 6px;">
+
+</div>
+
+**Доктор медицинских наук, ведущий научный сотрудник, врач-ревматолог.**
 
 Руководитель лаборатории изучения мультиморбидности при ревматических заболеваниях Научно-исследовательского института терапии и профилактической медицины — филиала ФИЦ Институт цитологии и генетики СО РАН (Новосибирск).
 
