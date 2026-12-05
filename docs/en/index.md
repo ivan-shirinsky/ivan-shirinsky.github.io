@@ -1,21 +1,29 @@
 # Ivan V. Shirinsky, MD, PhD, DMSc
 
+# Ivan V. Shirinsky, MD, PhD, DMSc
+
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 24px;">
 
- <a href="https://www.cochrane.org/get-involved/cochrane-membership">
-  <img src="member-badge-2026.png"
-       alt="Cochrane Member 2026"
-       style="width: 130px;">
-</a>
+  <a href="https://www.cochrane.org/get-involved/cochrane-membership">
+    <img src="member-badge-2026.png"
+         alt="Cochrane Member 2026"
+         style="width: 130px;">
+  </a>
 
-  <div style="font-size: 1.2em; font-weight: 500; line-height: 1.9; text-align: left;">
-   
+  <div style="flex: 1; min-width: 180px; display: flex; justify-content: center;">
+    <div style="font-size: 1.2em; font-weight: 500; line-height: 1.9; text-align: left;">
       Clinical Researcher<br>
       Rheumatologist<br>
       Evidence Synthesis<br>
       Cochrane Review Author
     </div>
   </div>
+
+  <img src="/assets/images/ivan-shirinsky.jpg"
+       alt="Ivan Shirinsky, clinical researcher and rheumatologist"
+       style="width: 220px; max-width: 100%; border-radius: 6px;">
+
+</div>
 
   <img src="/assets/images/ivan-shirinsky.jpg"
        alt="Ivan Shirinsky, clinical researcher and rheumatologist"
