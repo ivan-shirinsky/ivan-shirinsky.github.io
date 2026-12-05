@@ -5,17 +5,17 @@
   <a href="https://www.cochrane.org/get-involved/cochrane-membership">
     <img src="member-badge-2026.png"
          alt="Cochrane Member 2026"
-         style="width: 120px;">
+         style="width: 150px;">
   </a>
 
-<div style="flex: 1; min-width: 180px; display: flex; justify-content: center;">
-  <div style="font-size: 1.05em; font-weight: 600; line-height: 1.9; text-align: left;">
-    Clinical Researcher<br>
-    Rheumatologist<br>
-    Evidence Synthesis<br>
-    Cochrane Review Author
+  <div style="flex: 1; min-width: 180px; display: flex; justify-content: center;">
+    <div style="font-size: 1.2em; font-weight: 600; line-height: 1.9; text-align: left;">
+      Clinical Researcher<br>
+      Rheumatologist<br>
+      Evidence Synthesis<br>
+      Cochrane Review Author
+    </div>
   </div>
-</div>
 
   <img src="/assets/images/ivan-shirinsky.jpg"
        alt="Ivan Shirinsky, clinical researcher and rheumatologist"
