@@ -9,10 +9,8 @@
 <a href="https://www.cochrane.org/get-involved/cochrane-membership">
   <img src="member-badge-2026.png"
        alt="Cochrane Member 2026"
-       width="75">
+       style="float: left; width: 75px; margin: 0 16px 8px 0;">
 </a>
-
-## About me
 
 I am a practising rheumatologist and clinical researcher with over 25 years of experience in clinical and translational research. My professional and academic background encompasses both rheumatology and clinical immunology.
 
