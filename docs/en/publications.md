@@ -214,6 +214,23 @@ An international randomized clinical study investigating
 methotrexate withdrawal in patients with psoriatic
 arthritis receiving tofacitinib.
 
+## Book chapters
+
+### Cytokines in rheumatoid arthritis
+
+Shirinsky IV, Shirinsky VS.
+
+**Cytokines in Rheumatoid Arthritis.**
+
+In: Preedy VR, Hunter RJ, editors. *Cytokines*.
+Boca Raton: CRC Press / Taylor & Francis, 2011.
+Chapter 26, p. 403.
+
+ISBN: 978-1-57808-690-0.
+
+A book chapter reviewing the role of cytokines in the pathogenesis of rheumatoid arthritis and the immunological rationale for targeted therapies.
+
+[Publisher's website](https://www.routledge.com/Cytokines/Hunter-Preedy/p/book/9781578086900)
 ---
 
 ## Full publication list
