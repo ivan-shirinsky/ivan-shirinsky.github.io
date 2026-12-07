@@ -144,6 +144,24 @@ Nash P, Mease PJ, Fleishaker D, Wu J, Coates LC, Behrens F, Gladman DD, Kivitz A
 
 Международное рандомизированное клиническое исследование возможности отмены метотрексата у пациентов с псориатическим артритом, получающих тофацитиниб.
 
+## Главы в международных научных изданиях
+
+### Цитокины при ревматоидном артрите
+
+Shirinsky IV, Shirinsky VS.
+
+**Cytokines in Rheumatoid Arthritis.**
+
+In: Preedy VR, Hunter RJ, editors. *Cytokines*.
+Boca Raton: CRC Press / Taylor & Francis, 2011.
+Chapter 26, p. 403.
+
+ISBN: 978-1-57808-690-0.
+
+Глава международной научной монографии, посвящённая роли цитокинов в патогенезе ревматоидного артрита и иммунологическим основам таргетной терапии заболевания.
+
+[Сайт издательства](https://www.routledge.com/Cytokines/Hunter-Preedy/p/book/9781578086900)
+
 ---
 
 ## Полный список публикаций
