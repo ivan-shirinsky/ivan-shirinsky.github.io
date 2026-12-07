@@ -87,6 +87,7 @@
 
 - [Известия](https://iz.ru/2204866/uchenye-soobshchili-o-nekhvatke-dokazatelstv-polzy-kurkumy-pri-artroze-izi)
 - [RT](https://russiatoday.ru/science/article/1712769-kurkuma-polza-osteoartrit-obzor)
+- [Пятый канал](https://www.5-tv.ru/news/5098098/kurkuma-dla-sustavov-cto-skryvaetsa-zaobesaniami-proizvoditelej-badov/)
 
 ### Показатели международного внимания (Altmetric)
 
