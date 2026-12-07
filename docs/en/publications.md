@@ -230,7 +230,7 @@ ISBN: 978-1-57808-690-0.
 
 A book chapter reviewing the role of cytokines in the pathogenesis of rheumatoid arthritis and the immunological rationale for targeted therapies.
 
-[Publisher's website](https://www.routledge.com/Cytokines/Hunter-Preedy/p/book/9781578086900)
+[Publisher's website and table of contents](https://www.routledge.com/Cytokines/Hunter-Preedy/p/book/9781578086900)
 ---
 
 ## Full publication list
