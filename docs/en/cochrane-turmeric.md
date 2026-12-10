@@ -55,15 +55,49 @@ As lead author, I had primary responsibility for:
 
 ## International media coverage
 
-The review has received extensive international media coverage across Europe, North and South America, Asia, and Australia.
+The review has received extensive international media coverage across Europe, Asia, Africa, North and South America, and Oceania.
 
-According to media monitoring by Cochrane's communications team, more than 150 media articles and republications had been recorded by 26 November 2026, just one week after publication.
+According to media monitoring by Cochrane's communications team, within one week of publication (by 26 November 2026), the review had received:
 
-Media outlets covering the review include New Scientist, The Independent, Daily Mail, Everyday Health, ScienceDaily, elEconomista, Metrópoles, Infobae, and others.
+- **154 media articles and republications**
+- **Coverage in 31 countries**
+- **Coverage in 12 languages**
+- **Coverage across six continents**
+
+By 2 December 2026, more than 190 media articles and republications had been recorded across 35 countries.
+
+### Selected international media coverage
+
+- **United Kingdom:** New Scientist, The Independent, Daily Mail, European Medical Journal
+- **United States:** Everyday Health, ScienceDaily, HealthDay, Drugs.com, Rheumatology Advisor
+- **Germany:** Deutsches Ärzteblatt, Univadis
+- **Australia:** The Conversation, The Medical Republic
+- **New Zealand:** 1 News
+- **China:** ScienceNet
+- **India:** Tech Explorist, Medindia
+- **Brazil:** Metrópoles
+- **Egypt:** Youm7
+- **Spain:** elEconomista, Agencia SINC
+- **Portugal:** Público
+- **Argentina:** Infobae
+- **Colombia:** El Espectador
+- **South Korea:** Health Chosun
 
 Science journalists have shown particular interest in the methodological aspects of the review, especially the assessment of clinical trial trustworthiness.
 
 ### Altmetric Attention Score
+
+As of 10 December 2026, three weeks after publication:
+
+- **Altmetric Attention Score: 240**
+- **99th percentile** among more than 35 million research outputs tracked by Altmetric.
+- **Ranked 369th out of 14,984** research outputs from the Cochrane Database of Systematic Reviews.
+- **Ranked 661st out of 260,160** research outputs of similar age (among the top 0.3% by attention).
+- **Ranked 2nd out of 50** research outputs of similar age from the Cochrane Database of Systematic Reviews.
+
+These metrics reflect the substantial international attention received by the review.
+
+### Current Altmetric Attention Score (updated automatically):
 
 <script type="text/javascript" src="https://embed.altmetric.com/assets/embed.js"></script>
 
