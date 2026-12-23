@@ -55,7 +55,6 @@
 [DOI: 10.15789/1563-0625-ISC-3480](https://doi.org/10.15789/1563-0625-ISC-3480)
 
 ---
----
 
 ### [Современные проблемы мультиморбидности](https://ivan-shirinsky.github.io/multimorbidity-review/)
 
