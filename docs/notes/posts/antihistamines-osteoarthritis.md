@@ -51,3 +51,6 @@ tags:
 3. Shirinsky I, Shirinsky V. H1-antihistamines are associated with lower prevalence of radiographic knee osteoarthritis: a cross-sectional analysis of the Osteoarthritis Initiative data. *Arthritis Res Ther*. 2018;20:116. [DOI: 10.1186/s13075-018-1619-7](https://doi.org/10.1186/s13075-018-1619-7).
 
 4. Lai R, Zeng C, Zhu Z, et al. Intra-articular injection of Histamine H1-antihistamines for Knee Osteoarthritis: A Randomized Clinical Trial. *Arthritis Rheumatol*. 2026 Dec 21. [DOI: 10.1002/art.70418](https://doi.org/10.1002/art.70418).
+
+---
+[Вопросы и комментарии автору](mailto:ivan.shirinsky@gmail.com)
