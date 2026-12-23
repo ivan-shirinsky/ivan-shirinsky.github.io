@@ -4,6 +4,10 @@
 
 Clinical Researcher | Evidence Synthesis | Cochrane Review Author | Rheumatologist
 
+[**Download full academic CV (PDF)**](Ivan_Shirinsky_CV.pdf)
+
+*Last updated: 23 December 2026.*
+
 ## Current positions
 
 - Head, Laboratory of Multimorbidity in Rheumatic Diseases
