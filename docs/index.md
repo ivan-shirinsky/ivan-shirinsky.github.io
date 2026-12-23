@@ -26,9 +26,8 @@
 
 [Подробнее об исследовании и его освещении в СМИ →](cochrane-turmeric.md)
 
-*Shirinsky I, et al. Curcuma longa (turmeric) or its active ingredients for osteoarthritis. Cochrane Database of Systematic Reviews. 2026;11:CD014683.*
+Shirinsky I, et al. Curcuma longa (turmeric) or its active ingredients for osteoarthritis. *Cochrane Database of Systematic Reviews*. 2026;11:CD014683. DOI: [10.1002/14651858.CD014683.pub2](https://doi.org/10.1002/14651858.CD014683.pub2).
 
-[DOI: 10.1002/14651858.CD014683.pub2](https://doi.org/10.1002/14651858.CD014683.pub2)
 ---
 
 ### [Современные проблемы вторичных иммунодефицитов](https://www.mimmun.ru/mimmun/article/view/1522)
