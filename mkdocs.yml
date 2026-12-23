@@ -7,6 +7,12 @@ theme:
   features:
     - navigation.tabs
 
+plugins:
+  - search
+  - blog:
+      blog_dir: notes
+      post_url_format: "{slug}"
+
 nav:
   - Русский:
       - Главная: index.md
@@ -15,6 +21,7 @@ nav:
       - Публикации на английском языке: publications-en.md
       - Публикации на русском языке: publications-ru.md
       - Обзор Cochrane: cochrane-turmeric.md
+      - Научные заметки: notes/index.md
   - English:
       - Home: en/index.md
       - Our Research Team: en/team.md
