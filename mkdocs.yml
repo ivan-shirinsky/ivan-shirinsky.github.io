@@ -1,6 +1,6 @@
 site_name: Ivan Shirinsky | Rheumatology and Clinical Research
 site_url: https://ivanshirinsky.com/
-
+copyright: '© 2026 Ivan V. Shirinsky. Original texts are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, unless otherwise noted.'
 theme:
   name: material
   custom_dir: overrides
