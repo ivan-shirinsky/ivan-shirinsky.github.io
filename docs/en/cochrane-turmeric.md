@@ -33,6 +33,27 @@ Ten additional studies had unresolved trustworthiness concerns and were placed i
 
 The review highlights the importance of assessing not only the risk of bias but also the trustworthiness of primary studies included in systematic reviews and meta-analyses.
 
+## Open research materials { #open-research-materials }
+
+### Consensus risk-of-bias (RoB 2) assessments
+
+The original consensus risk-of-bias assessments for the Cochrane
+review comprise seven macro-enabled Excel workbooks covering
+pain, physical function, quality of life, treatment success,
+adverse events, serious adverse events, and withdrawals due
+to adverse events.
+
+The files were submitted to Cochrane in April 2026 and remained
+unchanged throughout peer review.
+
+The dataset is publicly available on Zenodo to facilitate
+research transparency, reproducibility, independent scrutiny,
+and methodological research in evidence synthesis.
+
+**[Access the dataset on Zenodo](https://doi.org/10.5281/zenodo.25620924)**
+
+DOI: 10.5281/zenodo.25620924
+
 ## My contribution
 
 As lead author, I had primary responsibility for:
