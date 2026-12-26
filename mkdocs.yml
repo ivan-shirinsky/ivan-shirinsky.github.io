@@ -30,3 +30,5 @@ nav:
       - Selected Publications: en/publications.md
       - Cochrane Review & Media Coverage: en/cochrane-turmeric.md
       - Curriculum Vitae: en/cv.md
+extra_javascript:
+  - javascripts/tags-bottom.js
