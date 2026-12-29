@@ -61,16 +61,15 @@ The findings received extensive international media coverage, including New Scie
 [Read the Cochrane Review](https://doi.org/10.1002/14651858.CD014683.pub2) |
 [Research findings and international media coverage](cochrane-turmeric.md)
 
-## Selected publications
+## Publications and academic record
 
 My published research encompasses clinical and
 population-based epidemiology, drug repurposing,
 clinical immunology, and international collaborative
 clinical research.
 
-[View selected English-language publications](publications.md)
-
-[Complete Academic Record](academic-record.md)
+- [Selected Publications](publications.md) — selected English-language journal articles.
+- [Complete Academic Record](academic-record.md) — comprehensive bibliography, including journal articles and conference abstracts.
 
 ## Academic and professional qualifications
 
