@@ -6,6 +6,8 @@ Clinical Researcher | Evidence Synthesis | Cochrane Review Author | Rheumatologi
 
 [**Download full academic CV (PDF)**](Ivan_Shirinsky_CV_public.pdf)
 
+**[Complete Academic Record](academic-record.md)**
+
 *Last updated: 23 December 2026.*
 
 ## Current positions

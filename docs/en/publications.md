@@ -4,6 +4,8 @@ A selection of publications reflecting my research
 in clinical epidemiology, drug repurposing,
 clinical immunology, and rheumatology.
 
+**[Complete Academic Record](academic-record.md)**
+
 ## Evidence synthesis
 
 ### Cochrane systematic review on turmeric for osteoarthritis
