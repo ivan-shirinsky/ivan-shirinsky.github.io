@@ -70,6 +70,8 @@ clinical research.
 
 [View selected English-language publications](publications.md)
 
+[Complete Academic Record](academic-record.md)
+
 ## Academic and professional qualifications
 
 - Doctor of Medical Sciences (Higher Doctorate) in Immunology, 2009
