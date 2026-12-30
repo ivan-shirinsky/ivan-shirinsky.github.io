@@ -578,11 +578,23 @@ Maria A. Shnayder. Effects of DNA methylation modulators on the properties of fi
 
 Travel and training awards are listed separately from research project funding.
 
-2007–2013: Recipient of multiple EULAR Congress travel grants.
+2013: EULAR Congress Travel Grant — Madrid, Spain.
 
 2012: EULAR bursary — Fellows’ Day and WIN with EULAR, Prague, Czech Republic.
 
+2012: EULAR Congress Travel Grant — Berlin, Germany.
+
+2011: EULAR Congress Travel Grant — London, United Kingdom.
+
+2010: EULAR Congress Travel Grant — Rome, Italy.
+
 2009: EULAR bursary — 11th EULAR Postgraduate Course in Rheumatology, Naples, Italy.
+
+2009: EULAR Congress Travel Grant — Copenhagen, Denmark.
+
+2008: EULAR Congress Travel Grant — Paris, France.
+
+2007: EULAR Congress Travel Grant — Barcelona, Spain.
 
 2006: EULAR bursary — 9th EULAR Postgraduate Course in Rheumatology, Warsaw, Poland.
 
