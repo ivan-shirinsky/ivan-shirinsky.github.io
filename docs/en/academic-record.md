@@ -596,9 +596,13 @@ Travel and training awards are listed separately from research project funding.
 
 2007: EULAR Congress Travel Bursary — Barcelona, Spain.
 
+2007: Salzburg Columbia Seminar on Internal Medicine, Salzburg, Austria. Competitively selected participant, fully funded.
+
 2006: EULAR bursary — 9th EULAR Postgraduate Course in Rheumatology, Warsaw, Poland.
 
 2002: EULAR clinical training bursary (September–November), Rheumatic Diseases Unit, University of Edinburgh / Western General Hospital, United Kingdom.
+
+2000: Cornell Salzburg Seminar on HIV Infection and AIDS, Salzburg, Austria. Competitively selected participant, fully funded.
 
 ## International professional training
 
