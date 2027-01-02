@@ -2,6 +2,36 @@
 
 {% block extrahead %}
   {{ super() }}
+
+  {% if page %}
+    {% set meta = page.meta or {} %}
+    {% set is_en = page.url.startswith("en/") %}
+    {% set is_article = page.url.startswith("notes/") and meta.date %}
+    {% set og_title = page.title or config.site_name %}
+    {% if page.url == "" %}
+      {% set og_title = "Иван Ширинский | Ревматология и клинические исследования" %}
+    {% elif page.url == "en/" %}
+      {% set og_title = "Ivan Shirinsky | Rheumatology and Clinical Research" %}
+    {% endif %}
+    {% set default_description = "Ivan Shirinsky — rheumatologist and clinical researcher. Osteoarthritis, multimorbidity and evidence-based medicine." if is_en else "Иван Ширинский — ревматолог, научный сотрудник. Остеоартрит, мультиморбидность и доказательная медицина." %}
+    {% set og_description = meta.description or default_description %}
+    {% set og_image = meta.image or "assets/images/ivan-shirinsky.jpg" %}
+    {% set og_image_url = config.site_url ~ og_image %}
+
+    <meta property="og:title" content="{{ og_title | striptags | e }}">
+    <meta property="og:description" content="{{ og_description | striptags | e }}">
+    <meta property="og:url" content="{{ page.canonical_url | e }}">
+    <meta property="og:type" content="{{ 'article' if is_article else 'website' }}">
+    <meta property="og:locale" content="{{ 'en_US' if is_en else 'ru_RU' }}">
+    <meta property="og:site_name" content="{{ 'Ivan Shirinsky | Rheumatology and Clinical Research' if is_en else 'Иван Ширинский | Ревматология и клинические исследования' }}">
+    <meta property="og:image" content="{{ og_image_url | e }}">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ og_title | striptags | e }}">
+    <meta name="twitter:description" content="{{ og_description | striptags | e }}">
+    <meta name="twitter:image" content="{{ og_image_url | e }}">
+  {% endif %}
+
   <script data-goatcounter="https://ivanshirinsky.goatcounter.com/count"
           async src="https://gc.zgo.at/count.js"></script>
 {% endblock %}
