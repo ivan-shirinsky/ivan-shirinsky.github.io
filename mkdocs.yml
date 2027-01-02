@@ -32,3 +32,6 @@ nav:
       - Curriculum Vitae: en/cv.md
 extra_javascript:
   - javascripts/tags-bottom.js
+
+hooks:
+  - hooks/opengraph.py

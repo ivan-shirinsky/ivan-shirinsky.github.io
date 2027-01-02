@@ -15,8 +15,8 @@
     {% endif %}
     {% set default_description = "Ivan Shirinsky — rheumatologist and clinical researcher. Osteoarthritis, multimorbidity and evidence-based medicine." if is_en else "Иван Ширинский — ревматолог, научный сотрудник. Остеоартрит, мультиморбидность и доказательная медицина." %}
     {% set og_description = meta.description or default_description %}
-    {% set og_image = meta.image or "assets/images/ivan-shirinsky.jpg" %}
-    {% set og_image_url = config.site_url ~ og_image %}
+    {% set og_image = meta.image or ("assets/images/og-default-en.png" if is_en else "assets/images/og-default-ru.png") %}
+    {% set og_image_url = og_image if og_image.startswith("https://") or og_image.startswith("http://") else config.site_url ~ og_image %}
 
     <meta property="og:title" content="{{ og_title | striptags | e }}">
     <meta property="og:description" content="{{ og_description | striptags | e }}">
